@@ -1,0 +1,61 @@
+export const policy = {
+  en: [
+    'About Us|Terms of Use|Privacy Notice|Phone number|Enter a phone number with 7 to 15 digits, including the country code where needed.|I accept the Terms of Use and have read the Privacy Notice.|Accept the terms to create an account.|I agree to share my profile, email, phone number, and CV with employers who subscribe to Pro.',
+    'Nearwork connects job seekers with employers in their area. Candidates can build a profile and upload a CV. Employers can see how many candidates are registered nearby and subscribe to Pro to view full profiles and contact candidates.',
+    'Provide accurate information and upload only CVs you have permission to share. Keep your account credentials secure. Employers may use candidate information only for recruitment. Harassment, resale, bulk collection, and unsolicited marketing are prohibited. Access may be suspended for misuse.',
+    'Employer Pro costs $49.99 USD every three months and renews until canceled. Manage or cancel renewal through the billing portal. Candidates decide what to include in their profiles. Nearwork does not guarantee interviews, job offers, or hires.',
+    'Nearwork collects account and contact information, location, and employer details or candidate skills, biography, and CV. We use this information to operate accounts, count candidates by area, connect candidates and employers, protect the service, and manage billing.',
+    'Location totals are visible without Pro. Active Pro employers can view candidate profiles, email addresses, phone numbers, and CVs. Employer phone numbers are private. Stripe processes payments. Nearwork uses an essential session cookie and remembers your chosen interface language in your browser.',
+    'Account and profile information remains associated with your account while it is open. Contact the site operator through the channel where you received access to request a copy, correction, or deletion of your information. Some records may be retained where needed for security, billing, or legal obligations.'
+  ],
+  ar: [
+    'من نحن|شروط الاستخدام|إشعار الخصوصية|رقم الهاتف|أدخل رقم هاتف من ٧ إلى ١٥ رقمًا، مع رمز البلد عند الحاجة.|أوافق على شروط الاستخدام وقد قرأت إشعار الخصوصية.|وافق على الشروط لإنشاء حساب.|أوافق على مشاركة ملفي وبريدي الإلكتروني ورقم هاتفي وسيرتي الذاتية مع أصحاب العمل المشتركين في Pro.',
+    'تربط Nearwork الباحثين عن عمل بأصحاب العمل في منطقتهم. يمكن للمرشحين إنشاء ملف ورفع سيرتهم الذاتية. يمكن لأصحاب العمل معرفة عدد المرشحين في منطقتهم والاشتراك في Pro لعرض الملفات الكاملة والتواصل معهم.',
+    'قدّم معلومات دقيقة وارفع فقط السير الذاتية التي يحق لك مشاركتها. حافظ على سرية بيانات الدخول. يُسمح لأصحاب العمل باستخدام بيانات المرشحين لأغراض التوظيف فقط. يُحظر التحرش وإعادة البيع والجمع بالجملة والتسويق غير المرغوب فيه. قد يُعلّق الوصول عند إساءة الاستخدام.',
+    'تكلفة Pro لأصحاب العمل 49.99 دولارًا أمريكيًا كل ثلاثة أشهر، ويتجدد الاشتراك حتى إلغائه. يمكنك إدارة التجديد أو إلغاؤه من بوابة الفوترة. يختار المرشحون محتوى ملفاتهم. لا تضمن Nearwork المقابلات أو عروض العمل أو التوظيف.',
+    'تجمع Nearwork بيانات الحساب والاتصال والموقع ومعلومات صاحب العمل أو مهارات المرشح ونبذته وسيرته الذاتية. نستخدم هذه المعلومات لإدارة الحسابات وإحصاء المرشحين حسب المنطقة وربطهم بأصحاب العمل وحماية الخدمة وإدارة الفوترة.',
+    'يمكن عرض الأعداد حسب الموقع دون Pro. يرى أصحاب العمل المشتركون في Pro ملفات المرشحين وبريدهم الإلكتروني وأرقام هواتفهم وسيرهم الذاتية. أرقام هواتف أصحاب العمل خاصة. تعالج Stripe المدفوعات. نستخدم ملف تعريف ارتباط ضروريًا للجلسة ونحفظ اللغة المختارة في متصفحك.',
+    'تبقى بيانات الحساب والملف مرتبطة بحسابك ما دام مفتوحًا. تواصل مع مشغّل الموقع عبر القناة التي حصلت منها على الوصول لطلب نسخة من معلوماتك أو تصحيحها أو حذفها. قد نحتفظ ببعض السجلات لأغراض الأمن أو الفوترة أو الالتزامات القانونية.'
+  ],
+  de: [
+    'Über uns|Nutzungsbedingungen|Datenschutzhinweise|Telefonnummer|Geben Sie 7 bis 15 Ziffern ein, bei Bedarf mit Ländervorwahl.|Ich akzeptiere die Nutzungsbedingungen und habe die Datenschutzhinweise gelesen.|Akzeptieren Sie die Bedingungen, um ein Konto zu erstellen.|Ich stimme zu, dass mein Profil, meine E-Mail-Adresse, meine Telefonnummer und mein Lebenslauf mit Pro-Arbeitgebern geteilt werden.',
+    'Nearwork verbindet Bewerber mit Arbeitgebern in ihrer Region. Bewerber können ein Profil erstellen und einen Lebenslauf hochladen. Arbeitgeber sehen die Anzahl der registrierten Bewerber vor Ort und können mit Pro vollständige Profile ansehen und Bewerber kontaktieren.',
+    'Machen Sie korrekte Angaben und laden Sie nur Lebensläufe hoch, die Sie teilen dürfen. Schützen Sie Ihre Zugangsdaten. Arbeitgeber dürfen Bewerberdaten nur für die Personalgewinnung verwenden. Belästigung, Weiterverkauf, massenhafte Datenerfassung und unerwünschte Werbung sind untersagt. Bei Missbrauch kann der Zugang gesperrt werden.',
+    'Arbeitgeber Pro kostet 49,99 USD alle drei Monate und verlängert sich bis zur Kündigung. Sie können die Verlängerung im Abrechnungsportal verwalten oder kündigen. Bewerber bestimmen den Inhalt ihres Profils. Nearwork garantiert keine Vorstellungsgespräche, Angebote oder Einstellungen.',
+    'Nearwork erfasst Konto- und Kontaktdaten, den Standort sowie Unternehmensdaten oder Fähigkeiten, Profiltext und Lebenslauf. Wir nutzen diese Informationen zur Kontoverwaltung, für regionale Bewerberzahlen, zur Kontaktvermittlung, zur Sicherheit und zur Abrechnung.',
+    'Regionale Zahlen sind ohne Pro sichtbar. Arbeitgeber mit aktivem Pro-Abonnement sehen Bewerberprofile, E-Mail-Adressen, Telefonnummern und Lebensläufe. Arbeitgeber-Telefonnummern bleiben privat. Stripe verarbeitet Zahlungen. Nearwork verwendet ein notwendiges Sitzungscookie und speichert Ihre Sprachauswahl im Browser.',
+    'Konto- und Profildaten bleiben Ihrem Konto zugeordnet, solange es besteht. Wenden Sie sich über den Kanal, über den Sie Zugang erhalten haben, an den Betreiber, um eine Kopie, Berichtigung oder Löschung zu beantragen. Einige Daten können für Sicherheit, Abrechnung oder gesetzliche Pflichten aufbewahrt werden.'
+  ],
+  it: [
+    'Chi siamo|Condizioni d’uso|Informativa sulla privacy|Numero di telefono|Inserisci da 7 a 15 cifre, includendo il prefisso internazionale se necessario.|Accetto le condizioni d’uso e ho letto l’informativa sulla privacy.|Accetta le condizioni per creare un account.|Acconsento a condividere profilo, email, numero di telefono e CV con i datori di lavoro abbonati a Pro.',
+    'Nearwork mette in contatto candidati e datori di lavoro della stessa zona. I candidati possono creare un profilo e caricare il CV. I datori di lavoro possono vedere quanti candidati sono registrati nella zona e abbonarsi a Pro per consultarne i profili completi e contattarli.',
+    'Fornisci dati accurati e carica solo CV che sei autorizzato a condividere. Proteggi le credenziali. Le aziende possono usare i dati dei candidati solo per la selezione del personale. Sono vietati molestie, rivendita, raccolta massiva e marketing indesiderato. Gli abusi possono comportare la sospensione dell’accesso.',
+    'Pro per aziende costa 49,99 USD ogni tre mesi e si rinnova fino alla disdetta. Puoi gestire o annullare il rinnovo nel portale di fatturazione. I candidati scelgono cosa includere nel profilo. Nearwork non garantisce colloqui, offerte o assunzioni.',
+    'Nearwork raccoglie i dati dell’account, i recapiti, la località e i dati aziendali oppure competenze, biografia e CV. Li usiamo per gestire gli account, contare i candidati per area, facilitare i contatti, proteggere il servizio e gestire la fatturazione.',
+    'I conteggi per area sono visibili senza Pro. Le aziende con Pro attivo vedono profili, email, numeri di telefono e CV dei candidati. I recapiti telefonici aziendali restano privati. Stripe elabora i pagamenti. Nearwork usa un cookie di sessione essenziale e salva la lingua selezionata nel browser.',
+    'I dati del profilo e dell’account rimangono associati all’account finché è aperto. Contatta il gestore tramite il canale con cui hai ricevuto l’accesso per richiederne copia, correzione o cancellazione. Alcuni dati possono essere conservati per sicurezza, fatturazione o obblighi di legge.'
+  ],
+  cs: [
+    'O nás|Podmínky používání|Zásady ochrany soukromí|Telefonní číslo|Zadejte 7 až 15 číslic, případně včetně předvolby země.|Souhlasím s podmínkami používání a seznámil/a jsem se se zásadami ochrany soukromí.|K vytvoření účtu je potřeba souhlasit s podmínkami.|Souhlasím se sdílením svého profilu, e-mailu, telefonního čísla a životopisu se zaměstnavateli s plánem Pro.',
+    'Nearwork propojuje uchazeče o práci se zaměstnavateli v jejich okolí. Uchazeči mohou vytvořit profil a nahrát životopis. Zaměstnavatelé zjistí počet registrovaných uchazečů v oblasti a s plánem Pro mohou zobrazit celé profily a uchazeče kontaktovat.',
+    'Uvádějte pravdivé údaje a nahrávejte pouze životopisy, které smíte sdílet. Chraňte přihlašovací údaje. Zaměstnavatelé smějí údaje uchazečů používat pouze k náboru. Obtěžování, přeprodej, hromadný sběr a nevyžádaný marketing jsou zakázány. Při zneužití může být přístup pozastaven.',
+    'Pro pro zaměstnavatele stojí 49,99 USD každé tři měsíce a obnovuje se do zrušení. Obnovování můžete spravovat nebo zrušit ve fakturačním portálu. Uchazeči rozhodují o obsahu svého profilu. Nearwork nezaručuje pohovor, pracovní nabídku ani přijetí.',
+    'Nearwork shromažďuje údaje o účtu, kontaktní údaje, lokalitu a údaje zaměstnavatele nebo dovednosti, profilový text a životopis. Údaje používáme ke správě účtů, zjišťování počtů podle oblasti, zprostředkování kontaktu, zabezpečení a fakturaci.',
+    'Počty podle lokality jsou dostupné bez plánu Pro. Zaměstnavatelé s aktivním plánem Pro vidí profily, e-maily, telefonní čísla a životopisy uchazečů. Telefonní čísla zaměstnavatelů jsou soukromá. Platby zpracovává Stripe. Nearwork používá nezbytný soubor cookie pro přihlášení a ukládá volbu jazyka do prohlížeče.',
+    'Údaje o účtu a profilu jsou s účtem spojeny po dobu jeho existence. O kopii, opravu nebo odstranění údajů požádejte provozovatele způsobem, kterým jste získali přístup. Některé údaje mohou být uchovány kvůli bezpečnosti, fakturaci nebo zákonným povinnostem.'
+  ]
+};
+export const policyKeys = 'about terms privacy phone phoneError termsConsent termsError consent'.split(' ');
+
+const previewKeys='keyword jobTitle previewConsent savePreview previewSaved locked findintro'.split(' ');
+const previewRows={
+  en:'Skill or job title|Job title (optional)|Show my city, skills, and job title in free search. Keep these fields free of names and contact information.|Save search preview|Search preview saved.|Upgrade to Pro for names, full profiles, CVs, and contact details.|Search by city, skill, or job title to find candidates.',
+  ar:'مهارة أو مسمى وظيفي|المسمى الوظيفي (اختياري)|أظهر مدينتي ومهاراتي ومسماي الوظيفي في البحث المجاني. لا تضع أسماء أو بيانات اتصال في هذه الحقول.|حفظ معاينة البحث|تم حفظ معاينة البحث.|اشترك في Pro لعرض الأسماء والملفات الكاملة والسير الذاتية وبيانات الاتصال.|ابحث بالمدينة أو المهارة أو المسمى الوظيفي للعثور على المرشحين.',
+  de:'Fähigkeit oder Berufsbezeichnung|Berufsbezeichnung (optional)|Stadt, Fähigkeiten und Berufsbezeichnung in der kostenlosen Suche anzeigen. Geben Sie hier keine Namen oder Kontaktdaten ein.|Suchvorschau speichern|Suchvorschau gespeichert.|Mit Pro sehen Sie Namen, vollständige Profile, Lebensläufe und Kontaktdaten.|Suchen Sie nach Stadt, Fähigkeit oder Berufsbezeichnung.',
+  it:'Competenza o ruolo|Ruolo (facoltativo)|Mostra città, competenze e ruolo nella ricerca gratuita. Evita nomi e recapiti in questi campi.|Salva anteprima di ricerca|Anteprima salvata.|Passa a Pro per vedere nomi, profili completi, CV e recapiti.|Cerca per città, competenza o ruolo.',
+  cs:'Dovednost nebo pracovní pozice|Pracovní pozice (nepovinná)|Zobrazit město, dovednosti a pracovní pozici ve vyhledávání zdarma. Do těchto polí neuvádějte jména ani kontaktní údaje.|Uložit náhled ve vyhledávání|Náhled byl uložen.|S plánem Pro uvidíte jména, celé profily, životopisy a kontaktní údaje.|Vyhledávejte podle města, dovednosti nebo pracovní pozice.'
+};
+export const previewCopy=Object.fromEntries(Object.entries(previewRows).map(([lang,row])=>[
+  lang,Object.fromEntries(row.split('|').map((value,index)=>[previewKeys[index],value]))
+]));
+
